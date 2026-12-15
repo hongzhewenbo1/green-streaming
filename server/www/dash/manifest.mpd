@@ -1,0 +1,51 @@
+<?xml version="1.0"?>
+<!-- MPD file Generated with GPAC version 2.5-DEV-rev29-g8de5d85f-master at 2024-05-02T14:28:29.114Z -->
+<MPD xmlns="urn:mpeg:dash:schema:mpd:2011" minBufferTime="PT1.500S" type="static" mediaPresentationDuration="PT0H9M56.458S" maxSubsegmentDuration="PT0H0M8.709S" profiles="urn:mpeg:dash:profile:full:2011">
+ <ProgramInformation moreInformationURL="https://gpac.io">
+  <Title>BBB</Title>
+ </ProgramInformation>
+
+ <Period duration="PT0H9M56.458S">
+  <AdaptationSet segmentAlignment="true" startWithSAP="1" subsegmentAlignment="true" subsegmentStartsWithSAP="1">
+   <Representation id="1" mimeType="audio/mp4" codecs="mp4a.40.2" audioSamplingRate="48000" bandwidth="128694">
+    <AudioChannelConfiguration schemeIdUri="urn:mpeg:dash:23003:3:audio_channel_configuration:2011" value="2"/>
+    <BaseURL>input_audio_128k_dashinit.mp4</BaseURL>
+    <SegmentBase indexRangeExact="true" indexRange="1033-2504">
+     <Initialization range="0-872"/>
+    </SegmentBase>
+   </Representation>
+  </AdaptationSet>
+  <AdaptationSet maxWidth="1280" maxHeight="720" maxFrameRate="24" par="16:9" startWithSAP="1" subsegmentStartsWithSAP="1">
+   <Representation id="2" mimeType="video/mp4" codecs="avc1.64000D" width="160" height="90" frameRate="24" sar="1:1" bandwidth="248070">
+    <BaseURL>input_video_160x90_250k_dashinit.mp4</BaseURL>
+    <SegmentBase indexRangeExact="true" indexRange="1091-2562">
+     <Initialization range="0-930"/>
+    </SegmentBase>
+   </Representation>
+   <Representation id="3" mimeType="video/mp4" codecs="avc1.640014" width="320" height="180" frameRate="24" sar="1:1" bandwidth="500966">
+    <BaseURL>input_video_320x180_500k_dashinit.mp4</BaseURL>
+    <SegmentBase indexRangeExact="true" indexRange="1092-2563">
+     <Initialization range="0-931"/>
+    </SegmentBase>
+   </Representation>
+   <Representation id="4" mimeType="video/mp4" codecs="avc1.64001E" width="640" height="360" frameRate="24" sar="1:1" bandwidth="768038">
+    <BaseURL>input_video_640x360_750k_dashinit.mp4</BaseURL>
+    <SegmentBase indexRangeExact="true" indexRange="1092-2563">
+     <Initialization range="0-931"/>
+    </SegmentBase>
+   </Representation>
+   <Representation id="5" mimeType="video/mp4" codecs="avc1.64001E" width="640" height="360" frameRate="24" sar="1:1" bandwidth="1028669">
+    <BaseURL>input_video_640x360_1000k_dashinit.mp4</BaseURL>
+    <SegmentBase indexRangeExact="true" indexRange="1092-2563">
+     <Initialization range="0-931"/>
+    </SegmentBase>
+   </Representation>
+   <Representation id="6" mimeType="video/mp4" codecs="avc1.64001F" width="1280" height="720" frameRate="24" sar="1:1" bandwidth="1489406">
+    <BaseURL>input_video_1280x720_1500k_dashinit.mp4</BaseURL>
+    <SegmentBase indexRangeExact="true" indexRange="1092-2563">
+     <Initialization range="0-931"/>
+    </SegmentBase>
+   </Representation>
+  </AdaptationSet>
+ </Period>
+</MPD>
